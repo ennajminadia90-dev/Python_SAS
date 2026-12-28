@@ -9,11 +9,10 @@ print(type(12.5))
 
 # test 2
 
-test = 12
+test = int(input("Donner un nombre : "))
 print(test*2)
 
-test2 = int(input("Donner un nombre : "))
-print(test2*2)
+
 
 # test 3
 

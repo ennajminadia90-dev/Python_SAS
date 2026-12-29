@@ -1,5 +1,5 @@
 
-montant = 5686
+montant = 568
 
 billets_50 = montant // 50
 montant = montant % 50
